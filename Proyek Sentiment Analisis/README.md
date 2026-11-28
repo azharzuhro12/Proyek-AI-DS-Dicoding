@@ -10,8 +10,6 @@ Tersedia aplikasi web interaktif berbasis **Streamlit** untuk mencoba prediksi s
 
 ![Demo Aplikasi Streamlit](demo.gif)
 
-> 🎥 **Video Resolusi Penuh:** [demo.mp4](demo.mp4) *(format WebM: [demo.webm](demo.webm))*.
-
 ---
 
 ## Masalah & Tujuan
@@ -85,9 +83,6 @@ Contoh hasil prediksi pada kalimat baru (`inference_Sentiment_Analysis.ipynb`):
 Proyek Sentiment Analisis/
 ├── app.py                                                 # Aplikasi Demo Interaktif Streamlit
 ├── demo.gif                                               # Animasi demo langsung memutar di GitHub
-├── demo.mp4                                               # Video rekaman demo aplikasi (MP4)
-├── demo.webm                                              # Video rekaman demo aplikasi (WebM)
-├── demo_preview.png                                       # Thumbnail tangkapan layar demo
 ├── slangwords.json                                        # Kamus normalisasi kata gaul/slang
 ├── data/
 │   └── ulasan_shoope.csv                                  # Data hasil scraping ulasan Shopee

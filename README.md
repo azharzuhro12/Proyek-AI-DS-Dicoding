@@ -13,8 +13,6 @@ Tersedia aplikasi web demo interaktif berbasis Streamlit:
 
 ![Demo Aplikasi Streamlit](Proyek%20Sentiment%20Analisis/demo.gif)
 
-> 🎥 **Video Demo:** [Tonton Video Demo (MP4)](Proyek%20Sentiment%20Analisis/demo.mp4) | [Format WebM](Proyek%20Sentiment%20Analisis/demo.webm)
-
 ### 🚀 Cara Menjalankan Demo:
 ```bash
 cd "Proyek Sentiment Analisis"
